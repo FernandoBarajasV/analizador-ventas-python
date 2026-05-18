@@ -1,0 +1,3 @@
+Promedio de ventas: 950
+Promedio de ganancias: 400 
+Venta max: 1800
